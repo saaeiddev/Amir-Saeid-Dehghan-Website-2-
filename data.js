@@ -5,6 +5,7 @@ window.PORTFOLIO_DATA = {
     { id: 'projects', label: 'My Projects', short: 'Projects', icon: 'projects', accent: '#7a8cff' },
     { id: 'books', label: 'My Books', short: 'Books', icon: 'books', accent: '#ff9f55' },
     { id: 'games', label: 'My Favorite Games', short: 'Games', icon: 'games', accent: '#8edc8d' },
+    { id: 'video-games', label: 'My Video Games', short: 'Video Games', icon: 'games', accent: '#65c9b0' },
     { id: 'movies', label: 'My Favorite Movies', short: 'Movies', icon: 'movies', accent: '#ca8cff' }
   ],
   music: [
@@ -45,6 +46,18 @@ window.PORTFOLIO_DATA = {
   books: [
     { title: 'Multimedia', subtitle: 'Art, technology and interactive media', status: 'In development', mark: 'MM' },
     { title: 'Future Book', subtitle: 'Reserved shelf for the next publication', status: 'Coming later', mark: '+' }
+  ],
+  videoGames: [
+    {
+      name: 'VESSEL: ECHOES OF THE WILD', category: '3D · Third-Person Adventure',
+      description: 'A browser-playable 3D adventure where a mysterious consciousness can inhabit living creatures and machines.',
+      url: 'https://saaeiddev.github.io/Vessel-Echoes-of-the-wild-2/', mark: 'VE'
+    },
+    {
+      name: 'The Last Chime', category: '2D · Fantasy Platform-Adventure',
+      description: 'Explore the world of Auralis, master magical movement abilities, and awaken the Dawn Chime.',
+      url: 'https://saaeiddev.github.io/The-Last-Chime/', mark: 'LC'
+    }
   ],
   games: [
     {
