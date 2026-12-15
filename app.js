@@ -25,6 +25,7 @@
       projects: '<path d="M4 7h6l2 2h8v10H4z"/><path d="M8 13h8M12 9v8"/>',
       books: '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4Z"/><path d="M8 4v16M11 8h5"/>',
       games: '<path d="M8 9h8a5 5 0 0 1 4.7 6.7l-.6 1.8a2 2 0 0 1-3.4.7L15 16H9l-1.7 2.2a2 2 0 0 1-3.4-.7l-.6-1.8A5 5 0 0 1 8 9Z"/><path d="M7 13h4M9 11v4M16 12h.01M18 14h.01"/>',
+      folder: '<path d="M3 7h7l2 2h9v10H3z"/>',
       movies: '<rect x="4" y="5" width="16" height="14" rx="3"/><path d="M4 9h16M8 5l2 4M14 5l2 4"/>',
       grid: '<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>'
     };
