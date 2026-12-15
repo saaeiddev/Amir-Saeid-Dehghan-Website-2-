@@ -102,6 +102,7 @@
     if (id === 'projects') return projectsContent();
     if (id === 'books') return booksContent();
     if (id === 'games') return gamesContent();
+    if (id === 'video-games') return videoGamesContent();
     if (id === 'movies') return moviesContent();
     return '<div class="empty-note">This folder is ready for content.</div>';
   }
@@ -143,6 +144,10 @@
       <div class="media-strip">${DATA.games.map(game => `<article class="media-item"><div class="media-cover"><span class="media-code">${game.code}</span></div><h3>${game.title}</h3><div class="media-meta">${game.platform} · ${game.year}</div><p>${game.description}</p></article>`).join('')}</div>`;
   }
 
+  function videoGamesContent() {
+    return header('My Video Games', 'Browser-playable games created by Amir Saeid Dehghan.', `${DATA.videoGames.length} games`) + `
+      <div class='project-gallery'>${DATA.videoGames.map(game => `<article class='project-card'><div class='project-mark'>${game.mark}</div><div><div class='category'>${game.category}</div><h3>${game.name}</h3><p>${game.description}</p><a class='open-link' href='${game.url}' target='_blank' rel='noopener noreferrer'>Play game <span>↗</span></a></div></article>`).join('')}</div>`;
+  }
   function moviesContent() {
     return header('Favorite Movies', 'A compact Apple TV-inspired collection inside the desktop environment.', `${DATA.movies.length} movies`) + `
       <div class="media-strip">${DATA.movies.map((movie, i) => `<article class="media-item"><button class="media-button" type="button" data-movie="${i}" aria-label="Open details for ${movie.title}"><div class="media-cover"><span class="media-code">${movie.code}</span></div><h3>${movie.title}</h3><div class="media-meta">${movie.genre} · ${movie.year}</div><p>${movie.info}</p></button></article>`).join('')}</div>`;
