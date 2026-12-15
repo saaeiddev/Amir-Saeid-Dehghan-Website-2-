@@ -5,7 +5,7 @@ window.PORTFOLIO_DATA = {
     { id: 'projects', label: 'My Projects', short: 'Projects', icon: 'projects', accent: '#7a8cff' },
     { id: 'books', label: 'My Books', short: 'Books', icon: 'books', accent: '#ff9f55' },
     { id: 'games', label: 'My Favorite Games', short: 'Games', icon: 'games', accent: '#8edc8d' },
-    { id: 'video-games', label: 'My Video Games', short: 'Video Games', icon: 'games', accent: '#8edc8d' },
+    { id: 'video-games', label: 'My Video Games', short: 'Video Games', icon: 'folder', accent: '#8edc8d' },
     { id: 'movies', label: 'My Favorite Movies', short: 'Movies', icon: 'movies', accent: '#ca8cff' }
   ],
   music: [
